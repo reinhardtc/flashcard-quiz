@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f4f5f7;
+  color: #1f2933;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.app {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+#progress {
+  color: #52606d;
+  margin: 0 0 0.75rem;
+}
+
+.card {
+  min-height: 160px;
+  border: 3px solid #cbd2d9;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Your JS can add these to #card to show a card's status */
+.card.known {
+  border-color: #2f9e44;
+}
+
+.card.unknown {
+  border-color: #e03131;
+}
+
+.card-side {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7b8794;
+}
+
+.card-text {
+  font-size: 1.2rem;
+  margin: 0.5rem 0 0;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+button {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #cbd2d9;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #eef0f3;
+}
+
+.btn-known {
+  border-color: #2f9e44;
+}
+
+.btn-unknown {
+  border-color: #e03131;
+}
+
+.btn-finish {
+  width: 100%;
+  background: #1f2933;
+  color: #fff;
+  border-color: #1f2933;
+}
+
+.btn-finish:hover {
+  background: #323f4b;
+}
+
+.tally {
+  color: #52606d;
+  text-align: center;
+}
+
+#missed-list {
+  padding-left: 1.2rem;
+}

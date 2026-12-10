@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcard Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Flashcard Quiz</h1>
+
+    <section id="quiz">
+      <p id="progress">Card 1 of 1</p>
+
+      <div id="card" class="card">
+        <span id="card-side" class="card-side">Question</span>
+        <p id="card-text" class="card-text">Your question appears here</p>
+      </div>
+
+      <div class="row">
+        <button id="prev" type="button">Prev</button>
+        <button id="flip" type="button">Flip</button>
+        <button id="next" type="button">Next</button>
+      </div>
+
+      <div class="row">
+        <button id="unknown" type="button" class="btn-unknown">Still learning</button>
+        <button id="known" type="button" class="btn-known">Got it</button>
+      </div>
+
+      <p class="tally">
+        Known: <span id="known-count">0</span> &middot;
+        Unknown: <span id="unknown-count">0</span>
+      </p>
+
+      <button id="finish" type="button" class="btn-finish">Finish quiz</button>
+    </section>
+
+    <section id="summary" hidden>
+      <h2>Results</h2>
+      <p id="summary-text"></p>
+      <h3>Review these:</h3>
+      <ul id="missed-list"></ul>
+      <button id="restart" type="button">Restart</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
